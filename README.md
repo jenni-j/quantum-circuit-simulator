@@ -24,7 +24,7 @@ Currently implemented:
 The project is being developed incrementally, with planned features including:
 
 - General n-qubit gate application
-- General-purpose quantum circuit construction and executio
+- General-purpose quantum circuit construction and execution
 - Generalisation of measurement beyond the current two-qubit implementation
 - Further implementation of quantum algorithms
 - Verification against an established quantum-computing framework such as Qiskit
