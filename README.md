@@ -2,7 +2,7 @@
 
 An early-stage state-vector quantum circuit simulator implemented from first principles in Python using NumPy.
 
-I am building this project to deepen my understanding of quantum computation while developing my software-engineering skills through testing, version control, and incremental implementation. The simulator implements the underlying linear algebra directly rather than relying on an existing quantum-computing framework.
+I am building this project to deepen my understanding of quantum computation while developing my software-engineering skills through testing and version control. The simulator implements the underlying linear algebra directly in order to get familiar with the theory from first principles, rather than relying on an existing quantum-computing framework.
 
 Currently implemented:
 
@@ -15,19 +15,16 @@ Currently implemented:
 - Two-qubit marginal probabilities
 - Single-qubit measurement within two-qubit states using probabilistic sampling
 - Post-measurement state collapse
-- Tests covering basis states, normalisation, gates, tensor products, entanglement, and measurement
+- Deutsch's algorithm, including all four Boolean oracles and tests verifying the distinction between constant and balanced functions
+- Tests covering basis states, normalisation, gates, tensor products, entanglement, measurement, and Deutsch's algorithm
 - Testing with pytest and linting/formatting with Ruff
 
 ## Planned
 
-The project will be developed incrementally, with planned features including:
+The project is being developed incrementally, with planned features including:
 
 - General n-qubit gate application
-- Quantum circuit representation and execution
+- General-purpose quantum circuit construction and executio
 - Generalisation of measurement beyond the current two-qubit implementation
-- Implementation of simple quantum algorithms
+- Further implementation of quantum algorithms
 - Verification against an established quantum-computing framework such as Qiskit
-
-## Approach
-
-The core simulator is implemented directly using Python and NumPy, without using an existing quantum-computing framework to perform the simulation. Existing frameworks may later be used to verify results.
